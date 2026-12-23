@@ -1,0 +1,8 @@
+# Temporary Excel lock files
+~$*.xlsx
+
+# Operating-system and temporary files
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
